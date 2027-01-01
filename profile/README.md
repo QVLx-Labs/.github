@@ -6,7 +6,7 @@
     Synthetic Contributors:
     Qu4z4r, nbmnb, $@77i3
 
-For documentation see here: [<kbd> MORE CODE </kbd>](https://docs.qvlx.com/docs/qvlx-documentation)
+For documentation see here: [<kbd> DOCUMENTATION </kbd>](https://docs.qvlx.com/docs/qvlx-documentation)
 
 For bonus code see this repo: [<kbd> MORE CODE </kbd>](https://github.com/STashakkori)
 
